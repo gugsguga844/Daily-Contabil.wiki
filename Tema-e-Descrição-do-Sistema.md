@@ -11,6 +11,6 @@ Dentre as principais funcionalidades do sistema, podemos destacar:
 * Cadastro de administradores (aqueles que gravarão os vídeos);
 * Cadastro de funcionários (aqueles a quem os vídeos se destinam);
 * Agenda fiscal atualizada constantemente;
-* Cadastro de empresas a serem utilizadas na agenda fiscal;
+* Cadastro de empresas a serem utilizadas na agenda fiscal.
 
 Por meio dos vídeos e da agenda, o processo de capacitação de funcionários não será mais um empecilho aos escritórios que, dessa forma, não precisarão buscar profissionais com vasta experiência e alta demanda salarial.
