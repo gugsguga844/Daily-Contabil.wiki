@@ -13,4 +13,6 @@ Dentre as principais funcionalidades do sistema, podemos destacar:
 * Agenda fiscal atualizada constantemente;
 * Cadastro de empresas a serem utilizadas na agenda fiscal.
 
-Por meio dos vídeos e da agenda, o processo de capacitação de funcionários não será mais um empecilho aos escritórios que, dessa forma, não precisarão buscar profissionais com vasta experiência e alta demanda salarial.
+## 3. Impacto Esperado
+A rotina diária de um escritório de contabilidade é marcada por prazos muitas vezes apertados, e, diante de imprevistos como pedidos de demissão, surge a necessidade da contratação de substitutos. O interesse dos escritórios é por profissionais experientes, que tenham conhecimento prévio dessas rotinas, contudo, há uma grande escassez desses profissionais, o que obriga os escritórios a contratarem profissionais sem experiência, que precisam ser capacitados e ensinados a lidarem com as muitas particularidades das empresas sob responsabilidade desse escritório. O grande problema é que, atualmente, a alta carga de conteúdos precisa ser ensinada por outro funcionário que, além de ter o conhecimento de todas as funções exercidas pelo funcionário anterior, precisa disponibilizar tempo fora de sua própria função.
+Por meio dos vídeos e da agenda fiscal, o processo de capacitação de funcionários não será mais um empecilho aos escritórios que, por meio desses recursos, não precisarão buscar profissionais com vasta experiência. Esses profissionais, além de escassos, costumam ter altas demandas salariais.
