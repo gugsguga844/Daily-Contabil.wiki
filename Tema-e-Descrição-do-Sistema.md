@@ -5,9 +5,12 @@ Chamado de **_Daily Contábil_**, este sistema visa facilitar a rotina diária d
 
 ## 2. Descrição do Sistema
 Dentre as principais funcionalidades do sistema, podemos destacar: 
-* Cadastro de vídeos por parte da administração dos escritórios em um Design System pré-estabelecido, organizado por tópicos;
+
+* Cadastro de vídeos pela administração dos escritórios em um Design System pré-estabelecido, organizado por tópicos;
 * Organização dos tópicos de acordo com o interesse da administração;
-* Cadastro de administradores (aqueles que gravarão os vídeos)
-* Cadastro de funcionários (aqueles a quem os vídeos se destinam)
-* Agenda fiscal atualizada constantemente  
-Conforme descrito acima, este projeto depende da interação entre o sistema e aqueles a quem é destinado, portanto 
+* Cadastro de administradores (aqueles que gravarão os vídeos);
+* Cadastro de funcionários (aqueles a quem os vídeos se destinam);
+* Agenda fiscal atualizada constantemente;
+* Cadastro de empresas a serem utilizadas na agenda fiscal;
+
+Por meio dos vídeos e da agenda, o processo de capacitação de funcionários não será mais um empecilho aos escritórios que, dessa forma, não precisarão buscar profissionais com vasta experiência e alta demanda salarial.
