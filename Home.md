@@ -1,6 +1,6 @@
 # **Seja bem-vindo à wiki do Daily Contábil!**
 
-## 1. [Tema e Descrição do Sistema](https://github.com/gugsguga844/Daily-Contabil/wiki/Tema-e-Descri%C3%A7%C3%A3o-do-Sistema)
+## [1. Tema e Descrição do Sistema](https://github.com/gugsguga844/Daily-Contabil/wiki/Tema-e-Descri%C3%A7%C3%A3o-do-Sistema)
 Descrição, objetivo, funcionalidades e impacto esperado.
 
 ## 2. Diagrama de Atividades
