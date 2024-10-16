@@ -26,4 +26,7 @@ Por meio dos vídeos e da agenda fiscal, o processo de capacitação de funcion�
 * Bootstrap
 ### Back-End:
 * PHP
+### Banco de Dados e Outras Tecnologias
 * MySQL
+* Docker
+* Docker Compose
