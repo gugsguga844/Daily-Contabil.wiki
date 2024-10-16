@@ -1,6 +1,6 @@
 # Daily Contábil
 
-Vídeo Explicativo:  
+Vídeo Explicativo: https://youtu.be/7i9pgH6xwuY 
 
 ## 1. Tema
 Chamado de **_Daily Contábil_**, este sistema visa facilitar a rotina diária de um escritório de contabilidade, em virtude das altas demandas do calendário fiscal anual e da escassez de profissionais qualificados para lidar com o exercício prático das atividades contábeis, por meio da disponibilização de tutoriais em vídeo, gravados e organizados pelo próprio escritório, alinhados a sua rotina de trabalho, além da exibição de uma agenda fiscal que contenha todas as empresas sob responsabilidade deste escritório, conforme suas respectivas obrigações fiscais.
@@ -30,3 +30,4 @@ Por meio dos vídeos e da agenda fiscal, o processo de capacitação de funcion�
 * MySQL
 * Docker
 * Docker Compose
+* Nginx
