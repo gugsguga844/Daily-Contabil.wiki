@@ -1,1 +1,1 @@
-![](https://imgur.com/a/ipOvGC7)![Diagrama de Atividades](https://imgur.com/a/ipOvGC7)
+![](https://github.com/gugsguga844/Daily-Contabil/blob/main/wiki_images/Diagrama%20de%20Atividades.jpg)
