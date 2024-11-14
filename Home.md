@@ -6,5 +6,6 @@ Descrição, objetivo, funcionalidades e impacto esperado.
 ## 2. [Diagrama de Atividades](https://github.com/gugsguga844/Daily-Contabil/wiki/Diagrama-de-Atividades)
 Fluxo de atividades das principais funcionalidades do sistema
 
-## 3. Banco de Dados
+## 3. [Banco de Dados](https://github.com/gugsguga844/Daily-Contabil/wiki/Modelagem-do-Banco-de-Dados)
+
 ## 4. Sistema
