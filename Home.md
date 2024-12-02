@@ -10,3 +10,4 @@ Fluxo de atividades das principais funcionalidades do sistema.
 Diagrama Entidade-Relacionamento do banco de dados do sistema.
 
 ## 4. Sistema
+### 4.1. Área Administrativa e de Usuário
