@@ -13,5 +13,5 @@ Diagrama Entidade-Relacionamento do banco de dados do sistema.
 Principais funcionalidades do Sistema
 ### 4.1. Área Administrativa e de Usuário
 Limitação de acessos.
-### 4.2. CRUD
+### 4.2. [CRUD](https://github.com/gugsguga844/Daily-Contabil/wiki/CRUD)
 Manipulação dos dados do banco de dados.
