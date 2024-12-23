@@ -11,3 +11,7 @@ Diagrama Entidade-Relacionamento do banco de dados do sistema.
 
 ## 4. Sistema
 Principais funcionalidades do Sistema
+### 4.1. Área Administrativa e de Usuário
+Limitação de acessos.
+### 4.2. CRUD
+Manipulação dos dados do banco de dados.
