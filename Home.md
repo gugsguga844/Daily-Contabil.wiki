@@ -15,3 +15,5 @@ Principais funcionalidades do Sistema
 Limitação de acessos.
 ### 4.2. [CRUD](https://github.com/gugsguga844/Daily-Contabil/wiki/CRUD)
 Manipulação dos dados do banco de dados.
+### 4.3. [Relação 1xN](https://github.com/gugsguga844/Daily-Contabil/wiki/1xN)
+Implementação de relação 1xN.
