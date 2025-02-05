@@ -19,4 +19,6 @@ Manipulação dos dados do banco de dados.
 Implementação de relação 1xN.
 ### 4.4. [Upload de Imagem](https://github.com/gugsguga844/Daily-Contabil/wiki/Upload)
 Implementação de Upload de Imagem.
+### 4.5. [Relação NxN](https://github.com/gugsguga844/Daily-Contabil/wiki/Rela%C3%A7%C3%A3o-NxN)
+Implementação de relação NxN.
 
